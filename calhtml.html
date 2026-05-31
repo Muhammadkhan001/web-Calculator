@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cal</title>
+    <style> 
+
+        .calculator{
+            width: 160px;
+            border : 3px solid rgb(24, 24, 49);
+            margin: 200px 550px;
+            background:rgb(192, 245, 255);
+            padding: 7px;
+
+
+        }
+
+
+        button{
+            width: 35px;
+            height: 30px;
+            background-color: rgb(74, 225, 245);
+            color: rgb(37, 37, 82);
+            border : 3px solid rgb(24, 24, 49);
+
+
+        }
+        #display{
+            background-color: rgb(153, 177, 167);
+            width: 120px;
+            height: 15px;
+
+
+
+        }
+    </style>
+</head>
+<body>
+    <div class = "calculator">
+        <input type="text" id ="display" readonly>
+        <button onclick =" appendvalue('Math.sin( ')"> sin</button>
+        <button onclick =" appendvalue('Math.cos(')">cos</button>
+        <button onclick =" appendvalue('Math.tan(')">tan</button>
+        <button onclick="appendvalue('+')" >+</button>
+
+
+
+
+        <button onclick="appendvalue('7')" >7</button>
+        <button onclick="appendvalue('8')" >8</button>
+        <button onclick="appendvalue('9')" >9</button>
+        <button onclick="appendvalue('/')" >/</button>
+
+        <button onclick="appendvalue('4')" >4</button>
+        <button onclick="appendvalue('5')" >5</button>
+        <button onclick="appendvalue('6')" >6</button>
+        <button onclick="appendvalue('*')" >*</button>
+
+        <button onclick="appendvalue('1')" >1</button>
+        <button onclick="appendvalue('2')" >2</button>
+        <button onclick="appendvalue('3')" >3</button>
+        <button onclick="appendvalue('-')" >-</button>
+
+
+        <button onclick="appendvalue('0')" >0</button>
+        <button onclick="appendvalue('.')" >.</button>
+        <button onclick="appendvalue('Math.PI')">pi</button>
+        <button onclick="del_last()">CE</button>
+        <button onclick="appendvalue('(')">(</button>
+        <button onclick="appendvalue(')')">)</button>
+        <button onclick="cleardisplay()" >C</button>
+        <button onclick="calculatef()" >=</button>
+
+        
+        
+
+
+
+
+
+    </div>
+    <script src="caljs.js"></script>
+</body>
+</html>
